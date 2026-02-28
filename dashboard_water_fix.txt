@@ -1,0 +1,1 @@
+                    <h3 class="fw-bold mb-1">0 <span class="fs-6 text-muted fw-normal">/ {{ user.profile.daily_water_target|default:8 }} glasses</span></h3>

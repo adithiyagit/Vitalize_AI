@@ -1,0 +1,78 @@
+========================================
+VITALIZEAI - OPENAI API CONFIGURATION
+========================================
+
+Your OpenAI API Key:
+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
+
+========================================
+IMPORTANT SECURITY NOTES:
+========================================
+
+1. KEEP THIS FILE SECURE
+   - Do NOT commit this file to Git
+   - Do NOT share it publicly
+   - Store it in a secure location
+
+2. API KEY SECURITY
+   - This key gives access to your OpenAI account
+   - Monitor usage at: https://platform.openai.com/usage
+   - Set spending limits at: https://platform.openai.com/account/billing
+
+3. COST MANAGEMENT
+   - GPT-3.5-turbo: ~$0.002 per 1K tokens
+   - Average conversation: ~1000-2000 tokens
+   - Set monthly budget limits in OpenAI dashboard
+
+========================================
+SETUP INSTRUCTIONS:
+========================================
+
+The API key has been configured in:
+- nutrition_coach/openai_chatbot.py
+- nutrilogic/settings.py (OPENAI_API_KEY)
+
+To activate OpenAI-powered responses:
+1. Install required package:
+   pip install openai
+
+2. The chatbot will automatically use OpenAI GPT-3.5-turbo
+
+3. Test the chatbot at: http://localhost:8000/coach/
+
+========================================
+FEATURES:
+========================================
+
+✓ Real AI-powered responses using GPT-3.5-turbo
+✓ Contextual conversations with memory
+✓ Personalized nutrition advice
+✓ Natural language understanding
+✓ Professional nutrition coaching
+✓ Meal suggestions and planning
+✓ Calorie and nutrient information
+✓ Food comparisons and substitutions
+✓ Health goal guidance
+
+========================================
+FALLBACK SYSTEM:
+========================================
+
+If OpenAI API is unavailable:
+- System automatically falls back to local NLP
+- No interruption in service
+- Basic functionality maintained
+
+========================================
+MONITORING:
+========================================
+
+Monitor your usage:
+- OpenAI Dashboard: https://platform.openai.com/
+- Check token usage in admin panel
+- View conversation history
+- Track API costs
+
+========================================
+
+

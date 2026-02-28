@@ -1,0 +1,13 @@
+                    {% if meal_plans %}
+                    {% with today_plan=meal_plans.0 %}
+                    <h3 class="fw-bold mb-1">{{ today_plan.total_calories|floatformat:0 }} <span class="fs-6 text-muted fw-normal">/ {{ user.profile.daily_calorie_target|default:2000 }}</span></h3>
+                    <div class="progress" style="height: 6px;">
+                        <div class="progress-bar bg-primary-vitalizeai" role="progressbar" style="width: {% widthratio today_plan.total_calories user.profile.daily_calorie_target|default:2000 100 %}%"></div>
+                    </div>
+                    {% endwith %}
+                    {% else %}
+                    <h3 class="fw-bold mb-1">0 <span class="fs-6 text-muted fw-normal">/ {{ user.profile.daily_calorie_target|default:2000 }}</span></h3>
+                    <div class="progress" style="height: 6px;">
+                        <div class="progress-bar bg-primary-vitalizeai" role="progressbar" style="width: 0%"></div>
+                    </div>
+                    {% endif %}
